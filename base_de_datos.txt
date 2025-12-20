@@ -1,0 +1,66 @@
+/* id alumno tutor iniciales nombre_apellidos rama carrera */
+
+0001 1 0 A.R.G. Ana_Rodriguez_Gomez Ingenieria Ingenieria_Informatica
+0002 1 0 L.F.M. Luis_Fernandez_Martinez Medicina Medicina
+0003 1 0 M.G.L. Marta_Gomez_Lopez Arquitectura Arquitectura
+0004 1 0 C.P.D. Carlos_Perez_Dominguez Derecho Derecho
+0005 1 0 S.M.R. Sofia_Martinez_Ruiz Administracion Administracion_de_Empresas
+0006 1 0 J.R.C. Javier_Ruiz_Castro Ingenieria Ingenieria_Industrial
+0007 1 0 E.T.V. Elena_Torres_Vega Psicologia Psicologia
+0008 1 0 D.N.F. Diego_Navarro_Fernandez Biologia Biologia
+0009 1 0 L.S.H. Laura_Sanchez_Herrera Economia Economia
+0010 1 0 P.H.M. Pablo_Herrera_Moreno Matematicas Matematicas
+0000 1 0 I.R.G. Isabel_Romero_Gomez Ingenieria Ingenieria_Civil
+0012 1 0 T.A.L. Tomas_Aguilar_Lopez Fisica Fisica
+0013 1 0 P.D.R. Paula_Delgado_Ramirez Quimica Quimica
+0014 1 0 R.V.S. Ruben_Vazquez_Santos Enfermeria Enfermeria
+0015 1 0 N.C.M. Nuria_Castro_Molina Periodismo Periodismo
+0016 1 0 S.M.P. Sergio_Molina_Pardo Ingenieria Ingenieria_Mecanica
+0017 1 0 C.L.N. Carmen_Leon_Nunez Historia Historia
+0018 1 0 A.P.R. Andres_Pardo_Rivas Filosofia Filosofia
+0019 1 0 R.H.F. Raquel_Herrero_Fuentes Turismo Turismo
+0020 1 0 V.I.M. Victor_Ibanez_Martinez Publicidad Publicidad_y_Relaciones_Publicas
+0021 1 0 B.R.G. Beatriz_Rivas_Gomez Ingenieria Ingenieria_Ambiental
+0022 1 0 A.B.S. Adrian_Blanco_Suarez Ingenieria Ingenieria_de_Telecomunicaciones
+0023 1 0 J.S.C. Julia_Suarez_Castro Matematicas Matematicas_Aplicadas
+0024 1 0 M.S.L. Marcos_Soria_Lopez Ciencias Ciencias_Politicas
+0025 1 0 I.D.M. Irene_Dominguez_Moreno Sociologia Sociologia
+0026 1 0 O.C.R. Oscar_Carrillo_Ramirez Ingenieria Ingenieria_Aeroespacial
+0027 1 0 N.C.T. Natalia_Campos_Torres Bioquimica Bioquimica
+0028 1 0 A.F.G. Alberto_Fuentes_Gomez Ingenieria Ingenieria_Electronica
+0029 1 0 D.A.R. Daniela_Arias_Ramirez Trabajo Social Trabajo_Social
+0030 1 0 G.M.L. Gonzalo_Medina_Lopez Criminologia Criminologia
+0031 1 0 L.B.F. Lorena_Bravo_Fernandez Diseno Diseno_Grafico
+0032 1 0 M.C.P. Mateo_Correa_Pardo Ciencias Ciencias_del_Deporte
+0033 1 0 V.F.G. Valeria_Ferrer_Gonzalez Logopedia Logopedia
+0034 1 0 H.S.M. Hugo_Salas_Morales Fisioterapia Fisioterapia
+0035 1 0 P.M.R. Patricia_Mena_Ruiz Veterinaria Veterinaria
+0036 1 0 S.P.G. Samuel_Pineda_Gonzalez Nanociencia Nanociencia_y_Nanotecnologia
+0037 1 0 C.O.V. Claudia_Ocampo_Vega Relaciones Relaciones_Internacionales
+0038 1 0 I.L.H. Ivan_Lozano_Hernandez Ingenieria Ingenieria_Agronomica
+0039 1 0 M.V.R. Marina_Vega_Ramirez Musicologia Musicologia
+0040 1 0 E.D.P. Esteban_Duarte_Perez Ingenieria Ingenieria_en_Energias_Renovables
+0041 1 0 A.R.M. Aitana_Rubio_Martinez Educacion Educacion_Infantil
+0042 1 0 A.M.L. Alex_Morales_Lopez Ingenieria Ingenieria_Biomedica
+0043 1 0 T.B.G. Teresa_Benitez_Gomez Bellas Bellas_Artes
+0044 1 0 J.C.S. Joel_Ceballos_Suarez Ciencias Ciencias_de_Datos
+0045 1 0 N.P.T. Noelia_Pastor_Torres Ingenieria Ingenieria_Quimica
+0046 1 0 D.R.M. Daniel_Requena_Moreno Podologia Podologia
+0047 1 0 S.G.R. Sara_Galindo_Ramirez Terapia Terapia_Ocupacional
+0048 1 0 H.P.V. Hector_Parra_Vega Linguistica Linguistica
+0049 1 0 C.V.L. Claudia_Valdes_Lopez Marketing Marketing
+0050 1 0 B.A.S. Bruno_Alvarez_Suarez Ingenieria Ingenieria_de_Software
+
+0051 0 1 A.M.R. Alicia_Moreno_Ruiz Ingenieria Ingenieria
+0052 0 1 R.L.G. Roberto_Luna_Gomez Matematicas Matematicas
+0053 0 1 V.S.T. Veronica_Santos_Torres Informatica Informatica
+0054 0 1 M.C.P. Miguel_Carrasco_Pardo Biologia Biologia
+0000 0 1 S.P.M. Sandra_Prieto_Morales Fisica Fisica
+0056 0 1 E.N.R. Eduardo_Nieves_Ramirez Quimica Quimica
+0057 0 1 N.R.G. Natalia_Rivera_Gomez Psicologia Psicologia
+0058 0 1 A.G.L. Adrian_Guzman_Lopez Economia Economia
+0059 0 1 L.Q.M. Lorena_Quintana_Martinez Derecho Derecho
+0060 0 1 H.B.S. Hugo_Benitez_Suarez Arquitectura Arquitectura
+
+9998 0 0 S.L.G. Samuel_Luna_Gomez NULL NULL
+9999 0 0 C.R.W. Cristiano_Ronaldo_Willirex NULL NULL
